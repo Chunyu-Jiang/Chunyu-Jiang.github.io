@@ -6,6 +6,7 @@
   Files this page expects (inside an "assets" folder next to this file):
     assets/cv.pdf         your CV
     assets/photo.jpg      your portrait
+    assets/forcefulhand.jpg  teaser for Forceful Hand
     assets/rcp.jpg        teaser for Residual Compliant Policy
     assets/handmimic.jpg  teaser for HandMimic
 
@@ -21,9 +22,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
 <title>Chunyu Jiang</title>
-<meta name="description" content="Chunyu Jiang is a master's student in Robotics at the GRASP Lab, University of Pennsylvania, working on robot manipulation, dexterous manipulation, and visuo-tactile policies.">
+<meta name="description" content="Chunyu Jiang is a master's student in Robotics at the GRASP Lab, University of Pennsylvania, working on robot learning for dexterous, contact-rich manipulation.">
 <meta property="og:title" content="Chunyu Jiang">
-<meta property="og:description" content="Master's student in Robotics at the GRASP Lab, University of Pennsylvania. Robot learning and manipulation.">
+<meta property="og:description" content="Master's student in Robotics at the GRASP Lab, University of Pennsylvania. Robot learning for dexterous, contact-rich manipulation.">
 <meta property="og:url" content="https://chunyu-jiang.github.io/">
 <meta property="og:type" content="website">
 
@@ -246,7 +247,8 @@ footer{
       <p>
         My research interests lie in robot learning and robot manipulation. Specifically, I work
         on dexterous manipulation, visuo-force and visuo-tactile policies, and compliant
-        manipulation for contact-rich tasks.
+        manipulation for contact-rich tasks. My next goal is to develop a System 0 foundation model
+        for dexterous, contact-rich manipulation and connect it to higher-level systems such as RUAs.
       </p>
     </div>
   </section>
@@ -256,9 +258,19 @@ footer{
     <div class="body">
 
       <article class="pub">
+        <img class="teaser" src="assets/forcefulhand.jpg" width="1440" height="605" loading="lazy" alt="">
+        <div class="pub-body">
+          <span class="venue">Under review, 2026</span>
+          <h3 class="pub-title">Forceful Hand: A General Policy for Compliant Dexterous Tool Manipulation</h3>
+          <p class="authors"><span class="me">Chunyu Jiang</span>, Zhuoyang Pan, Kostas Daniilidis, Nadia Figueroa</p>
+        </div>
+      </article>
+
+      <article class="pub">
         <img class="teaser" src="assets/rcp.jpg" width="1440" height="468" loading="lazy" alt="">
         <div class="pub-body">
           <span class="venue">Under review, 2026</span>
+          <span class="venue published">CoRL 2026 Workshop</span>
           <h3 class="pub-title">
             <a href="https://residual-compliant-policy.github.io">Residual Compliant Policy: Learning Compliant Policies from Few Demonstrations</a>
           </h3>
@@ -295,7 +307,7 @@ footer{
     </div>
   </section>
 
-  <footer>Last updated September 2026</footer>
+  <footer>Last updated December 2026</footer>
 
 </div>
 </body>
